@@ -1,0 +1,21 @@
+import java.util.Scanner; // Importa a classe Scanner para ler a entrada do usuário
+
+public class ConversorTemperatura {
+
+    public static void main(String[] args) {
+
+        // 1. Solicita a temperatura em Celsius ao usuário
+        Scanner scanner = new Scanner(System.in); // Cria um objeto Scanner
+        System.out.print("Digite a temperatura em graus Celsius: ");
+        double celsius = scanner.nextDouble(); // Lê o valor digitado pelo usuário e armazena na variável 'celsius'
+
+        // 2. Realiza a conversão para Fahrenheit
+        // A fórmula é (C * 9/5) + 32. Podemos usar 1.8 em vez de 9/5 para evitar problemas com divisões inteiras.
+        double fahrenheit = (celsius * 1.8) + 32;
+
+        // 3. Exibe o resultado da conversão
+        System.out.println("A temperatura em Fahrenheit é: " + fahrenheit + "°F");
+
+        scanner.close(); // Fecha o objeto Scanner para liberar recursos
+    }
+}
